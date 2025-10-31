@@ -1,0 +1,11 @@
+inline element:       
+*inline elements occupy only sufficient width required
+*inline elements don't start in a new line
+*inline elements allow other inline elements to sit behind
+*inline elements don't have top  and bottom margin
+blockline element:
+*block elements occupy the full irrespective and sufficient
+*block elements always start other element
+*block elements does'nt allow other elements to sit behind
+*block element have top and bottom  margin
+                                   
